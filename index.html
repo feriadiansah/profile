@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feri Adiansah - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PORTOFOLIO`S</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-img-container">
+                <img src="images/3 x 4.jpg" alt="Feri Adiansah" class="profile-img">
+            </div>
+            <h1>FERI ADIANSAH</h1>
+            <div class="divider"></div>
+            <p>INFORMATIKA - UNIVERSITAS GUNADARMA</p>
+            <div class="social-icons">
+                <a href="https://github.com/feriadiansah"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <h2>PORTFOLIO</h2>
+        <div class="divider-small"></div>
+        <p class="subtitle">Klik project untuk melihat detail gambar</p>
+        
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <a href="#modal-project1">
+                    <img src="images/dashb.png" alt="Project 1">
+                    <div class="overlay">
+                        <h3>Platform Online Course</h3>
+                        <p>Laravel & Filament</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-item">
+                <a href="#modal-project2">
+                    <img src="images/chatbot.png" alt="Project 2">
+                    <div class="overlay">
+                        <h3>Chatbot</h3>
+                        <p>Streamlit & Gemini API</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-item">
+                <a href="#modal-project3">
+                    <img src="images/das.png" alt="Project 3">
+                    <div class="overlay">
+                        <h3>Sewa Kantor</h3>
+                        <p>Laravel</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>ABOUT ME</h2>
+        <div class="divider-small"></div>
+        
+        <div class="about-container">
+            <div class="about-card">
+                <i class="fas fa-user-graduate"></i>
+                <h3>Pendidikan & Skill</h3>
+                <p>Seorang Mahasiswa semester 5 dengan pengalaman 1 tahun terakhir dengan bahasa PHP menggunakan framework Laravel dan memiliki basic bahasa Javascript, Java, dan Python.</p>
+            </div>
+            <div class="about-card">
+                <i class="fas fa-briefcase"></i>
+                <h3>Pengalaman</h3>
+                <p>Memiliki pengalaman praktik kerja lapangan saat SMK di Jakarta Global University maupun menggunakan dummy project. Saya dapat bekerja secara individu maupun tim dan memiliki keingintahuan tinggi mengenai lingkungan pemrograman.</p>
+            </div>
+        </div>
+
+        <div class="cv-container">
+            <a href="CV_feriadiansah.pdf" download class="btn-cv">
+                <i class="fas fa-download"></i> Download CV Saya
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>CONTACT ME</h2>
+        <div class="divider-small"></div>
+        
+        <div class="contact-container">
+            <p>Hubungi saya langsung melalui WhatsApp.</p>
+            
+            <a href="https://wa.me/6283874135884?text=Halo%20Feri,%20saya%20melihat%20portfolio%20anda..." target="_blank" class="btn-wa">
+                <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+            </a>
+
+            <div class="location-info">
+                <p><i class="fas fa-map-marker-alt"></i> Swadaya No. 51 Sukmajaya, Depok, Jawa Barat</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Feri Adiansah. All Rights Reserved.</p>
+    </footer>
+
+    <div id="modal-project1" class="modal">
+        <div class="modal-content">
+            <a href="#portfolio" class="close-btn">&times;</a>
+            <h3>Detail: Platform Online Course</h3>
+            <p>Dummy Project Platform Online Course untuk website menggunakan framework Laravel dan UI adminnya menggunakan Filament.</p>
+            <div class="gallery-scroll">
+                <img src="images/foto1.png" alt="Detail 1">
+                <img src="images/pay.png" alt="Detail 2">
+                <img src="images/adm.png" alt="Detail 3">
+            </div>
+        </div>
+    </div>
+
+    <!-- <div id="modal-project2" class="modal">
+        <div class="modal-content">
+            <a href="#portfolio" class="close-btn">&times;</a>
+            <h3>Detail: Generate LOA</h3>
+            <p>Project menggunakan Framework Angular untuk Generate LOA beasiswa dan menggunakan Firestore database.</p>
+            <div class="gallery-scroll">
+                <img src="https://via.placeholder.com/600x300?text=App+View+1" alt="Detail 1">
+                <img src="https://via.placeholder.com/600x300?text=App+View+2" alt="Detail 2">
+            </div>
+        </div>
+    </div> -->
+
+    <!-- <div id="modal-project3" class="modal">
+        <div class="modal-content">
+            <a href="#portfolio" class="close-btn">&times;</a>
+            <h3>Detail: Web Profile</h3>
+            <p>Web profile dibuat dengan HTML, CSS dan sentuhan PHP untuk contact us.</p>
+            <div class="gallery-scroll">
+                <img src="https://via.placeholder.com/600x300?text=Web+View+1" alt="Detail 1">
+                <img src="https://via.placeholder.com/600x300?text=Web+View+2" alt="Detail 2">
+            </div>
+        </div>
+    </div> -->
+
+</body>
+</html>
